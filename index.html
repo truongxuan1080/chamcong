@@ -293,6 +293,14 @@ nav.bot button.on{background:#eef4ff;color:var(--b2)}
 .pk{position:relative}.pkl{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:60;background:#fff;border:1px solid var(--bd);border-radius:14px;box-shadow:0 12px 30px rgba(15,23,42,.16);max-height:300px;overflow:auto;padding:4px}
 .pkl button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:none;text-align:left;padding:10px 12px;border-radius:10px;font-size:15px;cursor:pointer;color:var(--tx)}
 .pkl button span{color:var(--mu);font-size:13px;font-weight:600}.pkl button:hover,.pkl button:focus{background:#eef4ff}
+.lockb{border:1px solid var(--bd);background:#f1f4f9;border-radius:12px;min-width:42px;min-height:42px;font-size:18px;cursor:pointer;flex:none}
+.accs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:8px}
+.accs button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px;border:1.5px solid var(--bd);border-radius:16px;background:#fff;cursor:pointer;color:var(--tx)}
+.accs button.on{border-color:var(--b2);background:#eef4ff;box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+.accs .av{width:44px;height:44px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px}
+.accs small{color:var(--mu);font-weight:600}
+.kma{display:flex;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}.kma input{width:120px;font-weight:800;font-size:18px;text-align:center}.kma #kp_seq{width:80px}.kma span{font-weight:900;font-size:20px}.kma b{color:#16a34a;font-size:16px}
+.seg.cls{display:inline-flex;flex-wrap:wrap}
 
 </style>
 </head>
@@ -344,7 +352,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
  */function n(e){return e>=65&&e<=90||95===e||e>=97&&e<=122||e>=192&&e<=214||e>=216&&e<=246||e>=248&&e<=767||e>=880&&e<=893||e>=895&&e<=8191||e>=8204&&e<=8205||e>=8304&&e<=8591||e>=11264&&e<=12271||e>=12289&&e<=55295||e>=63744&&e<=64975||e>=65008&&e<=65533||e>=65536&&e<=983039}Object.defineProperty(r,"__esModule",{value:!0}),r.NC_NAME_START_CHAR="A-Z_a-z\xc0-\xd6\xd8-\xf6\xf8-\u02ff\u0370-\u037d\u037f-\u1fff\u200c-\u200d\u2070-\u218f\u2c00-\u2fef\u3001-\ud7ff\uf900-\ufdcf\ufdf0-\ufffd\ud800\udc00-\udb7f\udfff",r.NC_NAME_CHAR="-"+r.NC_NAME_START_CHAR+".0-9\xb7\u0300-\u036f\u203f-\u2040",r.NC_NAME_START_CHAR_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]$","u"),r.NC_NAME_CHAR_RE=new RegExp("^["+r.NC_NAME_CHAR+"]$","u"),r.NC_NAME_RE=new RegExp("^["+r.NC_NAME_START_CHAR+"]["+r.NC_NAME_CHAR+"]*$","u"),r.isNCNameStartChar=n,r.isNCNameChar=function(e){return n(e)||45===e||46===e||e>=48&&e<=57||183===e||e>=768&&e<=879||e>=8255&&e<=8256}},{}]},{},[15])(15)}));
 //# sourceMappingURL=exceljs.min.js.map</script>
 <script>
-const APP_VER = '4.0';
+const APP_VER = '4.1';
 const SEED = {"dm": {"params": {"DON_GIA_COM": 20000.0, "CONG_DOAN": 30000.0, "BHXH_NLD": 532000.0, "NGUONG_THUONG_SL": 100.0, "MUC_THUONG_SL": 500000.0, "DIEU_CONG": 0}, "may": [{"ma": "V1", "ghi": ""}, {"ma": "V2", "ghi": ""}, {"ma": "V3", "ghi": ""}, {"ma": "V5", "ghi": ""}, {"ma": "V6", "ghi": ""}, {"ma": "V7", "ghi": ""}, {"ma": "V8", "ghi": ""}, {"ma": "V9", "ghi": ""}], "bp": [{"ma": "DV", "ten": "Đẩy vòng", "loai": "MAY", "theo_may": true, "kien": false, "co_so": "", "dg": 90000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "KD", "ten": "Kéo đầu", "loai": "MAY", "theo_may": true, "kien": false, "co_so": "", "dg": 70000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "VS", "ten": "Vệ sinh máy", "loai": "QUY", "theo_may": true, "kien": false, "co_so": "TAN_MAY", "dg": 8500, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "TB", "ten": "Máy tự bo", "loai": "QUY", "theo_may": true, "kien": false, "co_so": "TAN_TU_BO_MAY", "dg": 20000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "MUI", "ten": "Mũi", "loai": "QUY", "theo_may": false, "kien": false, "co_so": "TONG_TAN", "dg": 15500, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "TC", "ten": "Tuôn cây", "loai": "QUY", "theo_may": false, "kien": false, "co_so": "TONG_TAN-TAN_TU_BO-BO_CAY_GHEP", "dg": 20000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "BAM", "ten": "Băm", "loai": "QUY", "theo_may": false, "kien": false, "co_so": "TONG_TAN-CUI_BIA_BAN-TAN_PHOI", "dg": 30000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "XB", "ten": "Xếp balet – phôi tươi", "loai": "KIEN", "theo_may": false, "kien": true, "co_so": "", "dg": null, "chuan": 26, "muc_the": null, "ghi": "Kiện gán người làm, giá theo hạng mục"}, {"ma": "PK", "ten": "Phôi khô", "loai": "QUY", "theo_may": false, "kien": true, "co_so": "", "dg": null, "chuan": 26, "muc_the": null, "ghi": "Quỹ = kiện phôi khô + sản lượng tổ nhập tay, chia theo công"}, {"ma": "XBCN", "ten": "Công nhật xếp balet", "loai": "CONG", "theo_may": false, "kien": false, "co_so": "", "dg": 200000, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "GOONG", "ten": "Goong", "loai": "QUY", "theo_may": false, "kien": false, "co_so": "TONG_TAN", "dg": 0, "chuan": 26, "muc_the": null, "ghi": "Hiện đang kiêm việc (Bảng giá → Kiêm việc). Khi có tổ riêng thì nhập đơn giá."}, {"ma": "VP", "ten": "Văn phòng", "loai": "THANG", "theo_may": false, "kien": false, "co_so": "", "dg": null, "chuan": 26, "muc_the": null, "ghi": ""}, {"ma": "DL", "ten": "Đốt lò", "loai": "THANG", "theo_may": false, "kien": false, "co_so": "", "dg": null, "chuan": 30, "muc_the": null, "ghi": ""}, {"ma": "XN", "ten": "Xe nâng", "loai": "THANG", "theo_may": false, "kien": false, "co_so": "", "dg": null, "chuan": 26, "muc_the": null, "ghi": "Nhập mức lương người lái ở Lương theo người"}], "ln": [{"bp": "VP", "ma": "VP001", "muc": 13500000.0}, {"bp": "VP", "ma": "VP002", "muc": 10000000.0}, {"bp": "VP", "ma": "VP003", "muc": 8000000.0}, {"bp": "VP", "ma": "VP004", "muc": 6500000.0}, {"bp": "VP", "ma": "VP005", "muc": 6500000.0}, {"bp": "DL", "ma": "DL001", "muc": 9000000.0}, {"bp": "DL", "ma": "DL002", "muc": 10000000.0}, {"bp": "XBCN", "ma": "XB006", "muc": 250000}], "tn": {"XE001": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE002": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE003": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE004": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XE005": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XE006": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE007": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XE008": {"tn": 400000.0, "cc": 400000.0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE009": {"tn": 0, "cc": 400000.0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE010": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE011": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE012": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XE013": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE014": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE015": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE016": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XE017": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XB001": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "XB002": {"tn": 0, "cc": 200000.0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "XB003": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XB004": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XB005": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "XB006": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "PK001": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "PK002": {"tn": 0, "cc": 0, "com": "C", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "MU001": {"tn": 0, "cc": 0, "com": "C", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TC001": {"tn": 0, "cc": 0, "com": "K", "bhxh": "C", "cd": "C", "stk": "", "nh": ""}, "TO001": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO002": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO003": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO004": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO005": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO006": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO007": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "TO008": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU001": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU002": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU003": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU004": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU005": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU006": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU007": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "QU008": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "VP001": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "VP002": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "VP003": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "VP004": {"tn": 500000.0, "cc": 500000.0, "com": "C", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "VP005": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}, "DL001": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "C", "stk": "", "nh": ""}, "DL002": {"tn": 0, "cc": 0, "com": "K", "bhxh": "K", "cd": "K", "stk": "", "nh": ""}}, "kiem": [{"id": "KV1", "viec": "Bốc goong phôi tươi", "co_so": "TONG_TAN", "dg": 18000, "ma": "DL002"}, {"id": "KV2", "viec": "Bo cây ghép", "co_so": "BO_CAY_GHEP", "dg": 20000, "ma": "TC001"}, {"id": "KV3", "viec": "Lương kỹ thuật", "co_so": "KHOAN_THANG", "dg": 3000000, "ma": "XE008"}], "hm": [{"bp": "XB", "hm": "(mặc định)", "dg": null}, {"bp": "XB", "hm": "Hàng 21", "dg": 70000}, {"bp": "XB", "hm": "Hàng 23", "dg": 65000}, {"bp": "XB", "hm": "Hàng 45", "dg": 55000}, {"bp": "XB", "hm": "Hàng 14", "dg": 80000}, {"bp": "PK", "hm": "Hàng 21", "dg": 90000}, {"bp": "PK", "hm": "Hàng 45", "dg": 70000}, {"bp": "PK", "hm": "Hàng domino", "dg": 230000}], "ns": [{"ma": "XE001", "ho_ten": "Đỗ Đức Chung", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE002", "ho_ten": "Huỳnh Vũ Khôi Nguyên", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE003", "ho_ten": "Trần Lê Minh Dũng", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE004", "ho_ten": "Chinh", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE005", "ho_ten": "Phạm Huy Hưng", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE006", "ho_ten": "Lương Văn Tuấn", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE007", "ho_ten": "Lê Văn Thực", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE008", "ho_ten": "Lê Đức Thoại", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE009", "ho_ten": "Tô Thanh Hoàn", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE010", "ho_ten": "Nguyễn Anh Tuấn", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE011", "ho_ten": "Trịnh Văn Yên", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE012", "ho_ten": "Lâm Văn Đảm", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE013", "ho_ten": "Lâm Văn Thưởng", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE014", "ho_ten": "Đỗ Đức Chức", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE015", "ho_ten": "Lê Minh Hải", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE016", "ho_ten": "Trần Viết Nhân", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XE017", "ho_ten": "Lê Trung Hiếu", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB001", "ho_ten": "Nguyễn Thị Hằng", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB002", "ho_ten": "Phạm Thị Thoa", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB003", "ho_ten": "Nguyễn Tuấn Khang", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB004", "ho_ten": "Ngót", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB005", "ho_ten": "Don", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "XB006", "ho_ten": "Nhi", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "PK001", "ho_ten": "Phan Thị Diền", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "PK002", "ho_ten": "Nguyễn Thị Xuyên", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "MU001", "ho_ten": "Nguyễn Minh Hùng", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TC001", "ho_ten": "Nông Thanh Nghĩa", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO001", "ho_ten": "Tổ xếp goong (đại diện Phạm Thanh Lam)", "nghi_tu": "2026-12-01", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO002", "ho_ten": "Tổ băm", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO003", "ho_ten": "Tổ máy tự bo V1", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO004", "ho_ten": "Tổ máy tự bo V3", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO005", "ho_ten": "Tổ máy tự bo V5", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO006", "ho_ten": "Tổ máy tự bo V6", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO007", "ho_ten": "Tổ máy tự bo V7", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "TO008", "ho_ten": "Tổ máy tự bo V8", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU001", "ho_ten": "Vệ sinh máy V1", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU002", "ho_ten": "Vệ sinh máy V2", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU003", "ho_ten": "Vệ sinh máy V3", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU004", "ho_ten": "Vệ sinh máy V5", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU005", "ho_ten": "Vệ sinh máy V6", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU006", "ho_ten": "Vệ sinh máy V7", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU007", "ho_ten": "Vệ sinh máy V8", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "QU008", "ho_ten": "Vệ sinh máy V9", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "VP001", "ho_ten": "Hoàng Trường Xuân", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "VP002", "ho_ten": "Phan Thị Như Uyên", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "VP003", "ho_ten": "Hoàng Thị Thương", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "VP004", "ho_ten": "Vũ Thành Đạt", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "VP005", "ho_ten": "Nguyễn Thị Oanh", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "DL001", "ho_ten": "Trần Như Chung", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}, {"ma": "DL002", "ho_ten": "Phạm Thanh Lam", "nghi_tu": "", "_t": "2026-12-01T00:00:00.000Z"}], "xv0": {"DV|V1": ["XE001"], "KD|V1": ["XE002", "XE003"], "KD|V2": ["XE004"], "DV|V2": ["XE005"], "DV|V3": ["XE006"], "KD|V3": ["XE007"], "DV|V5": ["XE008"], "KD|V5": ["XE009"], "DV|V6": ["XE010"], "KD|V6": ["XE011"], "DV|V7": ["XE012"], "KD|V7": ["XE013"], "DV|V8": ["XE014"], "KD|V8": ["XE015"], "DV|V9": ["XE016"], "KD|V9": ["XE017"], "XB": ["XB001", "XB002"], "XBCN": ["XB003", "XB004", "XB005", "XB006"], "PK": ["PK001", "PK002"], "MUI": ["MU001"], "TC": ["TC001"], "BAM": ["TO002"], "TB|V1": ["TO003"], "TB|V3": ["TO004"], "TB|V5": ["TO005"], "TB|V6": ["TO006"], "TB|V7": ["TO007"], "TB|V8": ["TO008"], "VS|V1": ["QU001"], "VS|V2": ["QU002"], "VS|V3": ["QU003"], "VS|V5": ["QU004"], "VS|V6": ["QU005"], "VS|V7": ["QU006"], "VS|V8": ["QU007"], "VS|V9": ["QU008"], "VP": ["VP001", "VP002", "VP003", "VP004", "VP005"], "DL": ["DL001", "DL002"]}, "alias": [], "xoa": {}, "giaT": "2026-12-01T00:00:00.000Z"}};
 </script>
 <script>
@@ -400,14 +408,16 @@ let ST = null;
 function load() { try { ST = JSON.parse(localStorage.getItem(KEY)); } catch (e) { ST = null; } if (ST) fix(); }
 let saveT = null;
 function save(now) { clearTimeout(saveT); const f = () => { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) { alert('Không lưu được dữ liệu trên thiết bị: ' + e.message); } }; if (now) f(); else saveT = setTimeout(f, 300); }
-function logAct(a) { if (!ST) return; ST.log = ST.log || []; ST.log.unshift({at: nowStr(), dev: ST.device.id, u: ST.device.user || '', a}); if (ST.log.length > 400) ST.log.length = 400; }
+function logAct(a) { if (!ST) return; ST.log = ST.log || []; ST.log.unshift({at: nowStr(), dev: ST.device.id, u: USER ? USER.ten : '', a: (USER ? USER.ten + ': ' : '') + a}); if (ST.log.length > 400) ST.log.length = 400; }
 function fix() {
   const dm = ST.dm; dm.params = dm.params || {}; dm.may = dm.may || []; dm.bp = dm.bp || []; dm.ln = dm.ln || []; dm.tn = dm.tn || {}; dm.kiem = dm.kiem || []; dm.hm = dm.hm || [];
+  dm.acc = dm.acc || []; dm.cl = dm.cl || [{ma: 'A', ten: 'Loại A'}, {ma: 'B', ten: 'Loại B'}];
+  for (const b of dm.bp) if (b.ma === 'PK' && b.chat_luong === undefined) b.chat_luong = true;
   dm.ns = dm.ns || []; dm.xv0 = dm.xv0 || {}; dm.alias = dm.alias || []; dm.xoa = dm.xoa || {}; ST.app = ST.app || {bi: 60};
   for (const k of ['DON_GIA_COM', 'CONG_DOAN', 'BHXH_NLD', 'NGUONG_THUONG_SL', 'MUC_THUONG_SL', 'DIEU_CONG']) if (!isNum(dm.params[k])) dm.params[k] = 0;
   for (const m of Object.values(ST.months || {})) fixMonth(m);
 }
-function fixMonth(m) { for (const k of ['xv', 'xvT', 'vang', 'tach', 'tubo', 'phoi', 'del']) m[k] = m[k] || {}; for (const k of ['can', 'kien', 'slt', 'cn', 'ps']) m[k] = m[k] || []; return m; }
+function fixMonth(m) { for (const k of ['xv', 'xvT', 'vang', 'tach', 'tubo', 'phoi', 'del', 'kbase']) m[k] = m[k] || {}; for (const k of ['can', 'kien', 'slt', 'cn', 'ps']) m[k] = m[k] || []; return m; }
 function newMonth(ym) { const nd = daysIn(ym); const wd = []; for (let d = 1; d <= 31; d++) wd.push(d > nd ? 0 : (wdName(ym, d) === 'CN' ? 0 : 1)); return fixMonth({wd, cui: null, bcg: null}); }
 function M(ym = ST.cur) { if (!ST.months[ym]) ST.months[ym] = newMonth(ym); return ST.months[ym]; }
 const curYM = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}`; };
@@ -423,7 +433,8 @@ const ymd = (ym, d) => `${ym}-${pad(d)}`;
 /* nghỉ việc từ ngày */
 const isOff = (ma, ym, d) => { const e = nsOf(ma); return !e || (e.nghi_tu && e.nghi_tu <= ymd(ym, d)); };
 const activeNS = (ym = ST.cur, d = DAY) => ST.dm.ns.filter(e => !isOff(e.ma, ym, d));
-const canMoney = () => (ST.device.role || 'VP') === 'VP';
+let USER = null;
+const canMoney = () => !!USER && USER.role === 'VP';
 const isVP = canMoney;
 function units() { const out = []; const mays = ST.dm.may.map(x => x.ma);
   for (const b of ST.dm.bp) { if (b.theo_may) for (const my of mays) out.push(b.ma + '|' + my); else out.push(b.ma); } return out; }
@@ -647,6 +658,31 @@ function personLines(R, ma) {
   return out;
 }
 
+/* ================= TÀI KHOẢN & MÃ PIN ================= */
+function sha256(str) {
+  const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  const b = new TextEncoder().encode(str), l = b.length, n = ((l + 9 + 63) >> 6) << 6, m = new Uint8Array(n); m.set(b); m[l] = 0x80;
+  const dv = new DataView(m.buffer); dv.setUint32(n - 4, l * 8); dv.setUint32(n - 8, Math.floor(l / 0x20000000));
+  const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19], W = new Array(64), r = (x, s) => (x >>> s) | (x << (32 - s));
+  for (let o = 0; o < n; o += 64) {
+    for (let i = 0; i < 16; i++) W[i] = dv.getUint32(o + i * 4);
+    for (let i = 16; i < 64; i++) { const s0 = r(W[i-15], 7) ^ r(W[i-15], 18) ^ (W[i-15] >>> 3), s1 = r(W[i-2], 17) ^ r(W[i-2], 19) ^ (W[i-2] >>> 10); W[i] = (W[i-16] + s0 + W[i-7] + s1) | 0; }
+    let [a, bb, c, d, e, f, g, h] = H;
+    for (let i = 0; i < 64; i++) { const t1 = (h + (r(e, 6) ^ r(e, 11) ^ r(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + W[i]) | 0, t2 = ((r(a, 2) ^ r(a, 13) ^ r(a, 22)) + ((a & bb) ^ (a & c) ^ (bb & c))) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = bb; bb = a; a = (t1 + t2) | 0; }
+    H[0] = (H[0] + a) | 0; H[1] = (H[1] + bb) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0; H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+  }
+  return H.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+}
+function pinHash(pin, salt) { let h = salt + ':' + pin; for (let i = 0; i < 300; i++) h = sha256(h + salt); return h; }
+const pinOK = p => /^\d{4,8}$/.test(p);
+function makeAcc(ten, role, pin) { const salt = rid(12); return {id: 'U' + rid(6), ten, role, salt, h: pinHash(pin, salt), t: isoNow()}; }
+function newRecovery() { const code = rid(4) + '-' + rid(4), salt = rid(10); ST.dm.rec = {salt, h: pinHash(code, salt)}; ST.dm.recT = isoNow(); return code; }
+let LOGIN = {sel: null, fail: 0, until: 0, mode: 'login'}, LAST_ACT = Date.now();
+const LOCK_MIN = 20;
+setInterval(() => { if (USER && Date.now() - LAST_ACT > LOCK_MIN * 60000) { USER = null; if (typeof closeModal === 'function') closeModal(); render(); } }, 30000);
+['click', 'keydown', 'touchstart'].forEach(ev => document.addEventListener(ev, () => { LAST_ACT = Date.now(); }, true));
+
 /* ================= GIAO DIỆN ================= */
 let TAB = 'cc', DAY = new Date().getDate(), GRP = null, SLV = 'can', KF = '', LGF = {g: '', q: ''}, NSQ = '', NSSEL = null, GIAV = 'bp';
 const TABS = [['cc', '🕘', 'Chấm công'], ['sl', '⚖️', 'Sản lượng'], ['cn', '➕', 'Công nhật'], ['lg', '💰', 'Lương'], ['ps', '💵', 'Phát sinh'], ['more', '☰', 'Thêm'],
@@ -658,6 +694,7 @@ const rerender = () => { keepScroll = true; render(); };
 function render() {
   const app = $('#app');
   if (!ST) { app.innerHTML = vSetup(); return; }
+  if (!USER) { app.innerHTML = vLogin(); setTimeout(() => { const f = $('#lg_pin') || $('#ca_ten'); f && f.focus(); }, 50); return; }
   const nd = daysIn(ST.cur); if (DAY > nd) DAY = nd; if (DAY < 1) DAY = 1;
   const T = tabsFor(); if (!T.find(t => t[0] === TAB)) TAB = 'cc';
   const bot = canMoney() ? T.slice(0, 6) : [T[0], T[1], T[2], T.find(t => t[0] === 'ns'), T.find(t => t[0] === 'xn'), T.find(t => t[0] === 'more')];
@@ -666,7 +703,7 @@ function render() {
   const y = window.scrollY;
   const cur = T.find(t => t[0] === TAB) || T[0];
   app.innerHTML = `<div class="top"><div class="r1"><div class="logo">🪵</div><div class="ttl"><h1><span class="short">${esc(cur[2])}</span><span class="full">Gỗ Trường Xuân · Chấm công & Lương</span></h1>
-     <div class="who"><span class="dot ${isVP() ? 'vp' : 'xg'}"></span>${esc(ST.device.name)} · ${isVP() ? 'Văn phòng' : 'Xưởng'} · v${APP_VER}</div></div><select id="ym">${monthOpts()}</select></div></div>
+     <div class="who"><span class="dot ${isVP() ? 'vp' : 'xg'}"></span>👤 ${esc(USER.ten)} · ${isVP() ? 'Văn phòng' : 'Xưởng'} · ${esc(ST.device.name)}</div></div><select id="ym">${monthOpts()}</select><button class="lockb" data-act="lock" title="Khoá / đổi người">🔒</button></div></div>
     <nav class="tabs">${T.filter(t => t[0] !== 'more').map(([k, i, t]) => `${['th', 'gia', 'xn'].includes(k) ? '<div class="nsep"></div>' : ''}<button data-tab="${k}" class="${TAB === k ? 'on' : ''}"><i>${i}</i><span>${t}</span></button>`).join('')}</nav>
     <main>${V[TAB]()}</main>
     <nav class="bot">${bot.map(([k, i, t]) => `<button data-tab="${k}" class="${TAB === k || (k === 'more' && more.some(x => x[0] === TAB)) ? 'on' : ''}"><i>${i}</i>${t}</button>`).join('')}</nav>`;
@@ -680,12 +717,34 @@ function monthOpts() {
 function vMore(list) { return `<div class="menu">${list.map(([k, i, t]) => `<button data-tab="${k}"><i>${i}</i>${t}</button>`).join('')}</div>`; }
 function vSetup() {
   return `<div class="login"><div class="logo">🪵</div><div class="card"><h2>Thiết lập lần đầu</h2>
-  <p class="muted">Danh sách nhân viên, bộ phận và bảng giá đã có sẵn. Chỉ cần đặt tên máy này.</p>
+  <p class="muted">Danh sách nhân viên, bộ phận và bảng giá đã có sẵn. Đặt tên máy và tạo tài khoản quản lý (văn phòng) với mã PIN.</p>
   <div class="g2" style="grid-template-columns:1fr">
    <label class="f">Tên thiết bị<input type="text" id="s_dev" placeholder="VD: ĐT xưởng – Samsung A15"></label>
-   <label class="f">Máy này dùng ở<select id="s_role"><option value="XUONG">Xưởng – chấm công, cân, kiện (không thấy tiền)</option><option value="VP">Văn phòng – bảng giá, phát sinh, tính lương</option></select></label>
-   <label class="f">Người dùng (ghi nhật ký)<input type="text" id="s_name" placeholder="VD: Tổ trưởng Hải / Kế toán Uyên"></label></div>
+   <label class="f">Tên tài khoản quản lý<input type="text" id="s_name" placeholder="VD: Kế toán Uyên"></label>
+   <label class="f">Mã PIN (4–8 số)<input type="password" id="s_pin" inputmode="numeric" maxlength="8" autocomplete="new-password"></label>
+   <label class="f">Nhập lại mã PIN<input type="password" id="s_pin2" inputmode="numeric" maxlength="8" autocomplete="new-password"></label></div>
+  <p class="muted">Tài khoản cho người ở xưởng (không thấy tiền) tạo sau ở mục 📱 Thiết bị. Hoặc nếu đã có máy văn phòng: tạo tạm rồi nhập file từ máy văn phòng để lấy tài khoản.</p>
   <p><button class="btn pri blk" data-act="setup">Bắt đầu</button></p></div></div>`;
+}
+function vLogin() {
+  const acc = ST.dm.acc, wait = Math.ceil((LOGIN.until - Date.now()) / 1000);
+  if (!acc.length) return `<div class="login"><div class="logo">🔐</div><div class="card"><h2>Tạo tài khoản quản lý</h2>
+    <p class="muted">Bản mới cần mã PIN để vào. Tạo tài khoản quản lý (văn phòng) cho máy này, hoặc nhập file từ máy văn phòng để lấy các tài khoản đã có.</p>
+    <div class="g2" style="grid-template-columns:1fr"><label class="f">Tên tài khoản<input type="text" id="ca_ten" placeholder="VD: Kế toán Uyên"></label>
+     <label class="f">Mã PIN (4–8 số)<input type="password" id="ca_pin" inputmode="numeric" maxlength="8"></label><label class="f">Nhập lại mã PIN<input type="password" id="ca_pin2" inputmode="numeric" maxlength="8"></label></div>
+    <p><button class="btn pri blk" data-act="accfirst">Tạo tài khoản</button></p>
+    <p><button class="btn blk" data-act="imppre">⬆ Nhập file từ máy văn phòng</button></p><input type="file" id="impfile" accept=".xlsx" style="display:none"></div></div>`;
+  if (LOGIN.mode === 'forgot') return `<div class="login"><div class="logo">🔑</div><div class="card"><h2>Quên mã PIN</h2>
+    <p class="muted">Nhập <b>mã khôi phục</b> (được cho khi tạo tài khoản quản lý đầu tiên, dạng XXXX-XXXX) rồi đặt PIN mới. Hoặc nhờ người có tài khoản văn phòng vào 📱 Thiết bị đặt lại PIN cho mình.</p>
+    <div class="g2" style="grid-template-columns:1fr"><label class="f">Tài khoản<select id="fg_u">${acc.map(x => `<option value="${x.id}" ${x.id === LOGIN.sel ? 'selected' : ''}>${esc(x.ten)}</option>`).join('')}</select></label>
+     <label class="f">Mã khôi phục<input type="text" id="fg_code" autocapitalize="characters"></label><label class="f">PIN mới<input type="password" id="fg_pin" inputmode="numeric" maxlength="8"></label></div>
+    <div class="row" style="margin-top:12px"><button class="btn" data-act="lgback">← Quay lại</button><span class="sp"></span><button class="btn pri" data-act="forgotok">Đặt PIN mới</button></div></div></div>`;
+  if (!LOGIN.sel || !acc.find(x => x.id === LOGIN.sel)) LOGIN.sel = (acc.find(x => x.id === ST.app.lastUser) || acc[0]).id;
+  return `<div class="login"><div class="logo">🪵</div><div class="card"><h2 style="text-align:center">Chấm công TX</h2><p class="muted" style="text-align:center;margin-top:0">${esc(ST.device.name)}</p>
+    <div class="accs">${acc.map(x => `<button data-lgsel="${x.id}" class="${x.id === LOGIN.sel ? 'on' : ''}"><span class="av">${esc(x.ten.trim().split(/\s+/).pop().slice(0, 1).toUpperCase())}</span><b>${esc(x.ten)}</b><small>${x.role === 'VP' ? 'Văn phòng' : 'Xưởng'}</small></button>`).join('')}</div>
+    <label class="f" style="margin-top:14px">Mã PIN<input type="password" id="lg_pin" inputmode="numeric" maxlength="8" autocomplete="current-password" style="font-size:26px;letter-spacing:10px;text-align:center" ${wait > 0 ? 'disabled' : ''}></label>
+    ${wait > 0 ? `<p class="bad" style="text-align:center">Sai nhiều lần – thử lại sau ${wait} giây</p>` : LOGIN.fail ? `<p class="bad" style="text-align:center">Sai mã PIN (${LOGIN.fail} lần)</p>` : ''}
+    <p><button class="btn pri blk" data-act="login" ${wait > 0 ? 'disabled' : ''}>Vào</button></p><p style="text-align:center"><button class="btn sm" data-act="forgot">Quên mã PIN?</button></p></div></div>`;
 }
 function dayBar() {
   const ym = ST.cur, nd = daysIn(ym), m = M(), wd = m.wd[DAY - 1], src = rosterSrc(ym, DAY), fut = DAY > lastDayLimit(ym);
@@ -840,7 +899,19 @@ function vCan() {
 }
 const kienBPs = () => ST.dm.bp.filter(b => b.kien || b.loai === 'KIEN');
 const kKhoi = x => (x.day > 0 && x.rong > 0 && x.dai > 0 && x.n > 0) ? r4(x.day * x.rong * x.dai * x.n / 1e9) : 0;
-function nextKien(m, ym) { const pre = 'K' + ym.slice(2, 4) + ym.slice(5) + '-'; let mx = 0; for (const k of m.kien) if (S(k.ma).startsWith(pre)) mx = Math.max(mx, parseInt(k.ma.slice(pre.length)) || 0); return pre + String(mx + 1).padStart(3, '0'); }
+/* mã kiện = mã cơ bản (sửa được, nhớ theo tháng) + '-' + số chạy tự động 001, 002…
+   xếp balet: K2612-001; phôi khô theo chất lượng: A2612-001, B2612-001 */
+const hasCL = bp => !!(bpOf(bp) || {}).chat_luong;
+const kKey = (bp, cl) => hasCL(bp) ? bp + '|' + (cl || '') : bp;
+function kBase(bp, cl, ym = ST.cur) { const m = M(ym), k = kKey(bp, cl); if (m.kbase[k]) return m.kbase[k];
+  const o = bpOf(bp) || {}; return (hasCL(bp) ? (cl || 'A') : (o.kpre || 'K')) + ym.slice(2, 4) + ym.slice(5); }
+function kNextSeq(base, exceptId) { let mx = 0; const pre = U(base) + '-';
+  for (const mm of Object.values(ST.months)) for (const k of mm.kien) if (k.id !== exceptId && U(k.ma).startsWith(pre)) { const n = parseInt(k.ma.slice(pre.length)); if (n > mx) mx = n; }
+  return String(mx + 1).padStart(3, '0'); }
+function splitKMa(ma) { const i = S(ma).lastIndexOf('-'); return i > 0 ? [ma.slice(0, i), ma.slice(i + 1)] : [ma, '']; }
+/* hạng mục theo chiều dày: dày 21/23/45… → hạng mục có số đó (VD "Hàng 21"); không trùng thì chọn tay */
+function hmByDay(bp, day) { if (!(day > 0)) return null; const re = new RegExp('(^|\\D)' + String(day).replace('.', '\\.') + '(\\D|$)');
+  const h = ST.dm.hm.filter(y => y.bp === bp && y.hm !== HM_DEF && re.test(y.hm)); return h.length ? h[0].hm : null; }
 function vKien() {
   const m = M(), KL = kienBPs(); if (KF && !KL.some(x => x.ma === KF)) KF = '';
   if (!KF) { const cards = KL.map(x => { const l = m.kien.filter(y => y.bp === x.ma), ld = l.filter(y => y.d === DAY);
@@ -850,7 +921,7 @@ function vKien() {
   const o = bpOf(KF), pt = o.loai === 'KIEN';
   const today = m.kien.filter(x => x.d === DAY && x.bp === KF).sort((a, b) => S(a.ma).localeCompare(S(b.ma))), mk = m.kien.filter(x => x.bp === KF);
   const kd = r4(today.reduce((a, x) => a + kKhoi(x), 0)), km = r4(mk.reduce((a, x) => a + kKhoi(x), 0));
-  const list = today.map(x => `<div class="ent" data-kien="${esc(x.id)}" style="cursor:pointer"><div><div class="c">📦 ${esc(x.ma)} <span class="chip">${esc(x.hm || (pt ? 'giá mặc định' : 'chưa chọn hạng mục'))}</span></div>
+  const list = today.map(x => `<div class="ent" data-kien="${esc(x.id)}" style="cursor:pointer"><div><div class="c">📦 ${esc(x.ma)} ${x.cl ? `<span class="chip y">${esc((ST.dm.cl.find(c => c.ma === x.cl) || {ten: x.cl}).ten)}</span>` : ''} <span class="chip">${esc(x.hm || (pt ? 'giá mặc định' : 'chưa chọn hạng mục'))}</span></div>
       <div class="meta">${fmt(x.day)}×${fmt(x.rong)}×${fmt(x.dai)} mm · ${fmt(x.n)} thanh</div>
       ${pt ? `<div class="meta">👷 ${(x.ppl || []).length ? x.ppl.map(ma => esc(nameOf(ma)) + ' (' + esc(ma) + ')').join(', ') : '<span class="bad">chưa gán người</span>'}</div>` : ''}${x.ghi ? `<div class="meta">${esc(x.ghi)}</div>` : ''}</div>
       <div class="t">${fmt(kKhoi(x), 4)} m³</div><div>›</div></div>`).join('') || '<p class="muted">Chưa có kiện nào trong ngày.</p>';
@@ -870,18 +941,23 @@ let KIEN = null;
 function modalKien(id) {
   const m = M(), x0 = id ? m.kien.find(x => x.id === id) : null, bp = x0 ? x0.bp : KF, o = bpOf(bp), pt = o.loai === 'KIEN';
   const last = [...m.kien].filter(y => y.bp === bp).sort((a, b) => S(a.t).localeCompare(S(b.t))).pop() || {};
-  const x = x0 || {ma: nextKien(m, ST.cur), d: DAY, day: last.day ?? null, rong: last.rong ?? null, dai: last.dai ?? null, n: null, ppl: last.ppl ? [...last.ppl] : [], hm: last.hm || '', ghi: ''};
-  KIEN = {id: x0 ? x0.id : null, bp};
+  const cl0 = x0 ? (x0.cl || '') : (hasCL(bp) ? (last.cl || (ST.dm.cl[0] || {}).ma || 'A') : '');
+  const x = x0 || {d: DAY, cl: cl0, day: last.day ?? null, rong: last.rong ?? null, dai: last.dai ?? null, n: null, ppl: last.ppl ? [...last.ppl] : [], hm: last.hm || '', ghi: ''};
+  if (!x0) { const h = hmByDay(bp, x.day); if (h) x.hm = h; }
+  const [base, seq] = x0 ? splitKMa(x0.ma) : [kBase(bp, cl0), ''];
+  KIEN = {id: x0 ? x0.id : null, bp, cl: cl0, base0: base};
   const plist = kienCand(bp, x.d, new Set(x.ppl || []));
   const hs = ST.dm.hm.filter(y => y.bp === bp && y.hm !== HM_DEF);
   const nf = (idf, lab, v) => `<label class="f">${lab}<input type="number" id="${idf}" value="${v ?? ''}" inputmode="decimal" step="any"></label>`;
   showModal(`<h3>${pt ? '🪵' : '📦'} ${x0 ? 'Sửa kiện ' + esc(x0.ma) : 'Thêm kiện'} – ${esc(o.ten)}<button class="x" data-act="mclose">✕</button></h3>
     <div class="g2" style="grid-template-columns:1fr 1fr">
-     <label class="f">Mã kiện (tự động)<input type="text" id="kp_ma" value="${esc(x.ma)}" autocapitalize="characters"></label>
-     <label class="f">Ngày<input type="number" id="kp_d" min="1" max="${daysIn(ST.cur)}" value="${x.d}" inputmode="numeric"></label>
+     ${hasCL(bp) ? `<div class="f" style="grid-column:1/-1">Chất lượng<div class="seg cls" style="margin-top:4px">${ST.dm.cl.map(c => `<button type="button" data-kcl="${esc(c.ma)}" class="${c.ma === x.cl ? 'on' : ''}">${esc(c.ten)}</button>`).join('')}<button type="button" data-act="cladd">＋</button></div></div>` : ''}
+     <div class="f" style="grid-column:1/-1">Mã kiện <span class="muted" style="font-weight:600">(mã cơ bản sửa được · số chạy tự động)</span>
+      <div class="kma"><input type="text" id="kp_base" value="${esc(base)}" autocapitalize="characters"><span>-</span><input type="text" id="kp_seq" value="${esc(seq || kNextSeq(base, KIEN.id))}" inputmode="numeric"><b id="kp_full"></b></div></div>
+     <label class="f">Ngày<input type="number" id="kp_d" min="1" max="${daysIn(ST.cur)}" value="${x.d}" inputmode="numeric"></label><div></div>
      ${nf('kp_day', 'Dày (mm)', x.day)}${nf('kp_rong', 'Rộng (mm)', x.rong)}${nf('kp_dai', 'Dài (mm)', x.dai)}${nf('kp_n', 'Số thanh', x.n)}</div>
     <div class="sumbar" style="margin-top:10px"><span>Khối = dày × rộng × dài × số thanh / 10⁹</span><span id="kp_khoi">-</span></div>
-    <label class="f">Hạng mục<select id="kp_hm"><option value="">${pt ? '(không – giá mặc định)' : '(chưa chọn)'}</option>${hs.map(y => `<option ${U(y.hm) === U(x.hm) ? 'selected' : ''}>${esc(y.hm)}</option>`).join('')}</select></label>
+    <label class="f">Hạng mục <span class="muted" id="kp_hmauto" style="font-weight:600"></span><select id="kp_hm"><option value="">${pt ? '(không – giá mặc định)' : '(chưa chọn)'}</option>${hs.map(y => `<option ${U(y.hm) === U(x.hm) ? 'selected' : ''}>${esc(y.hm)}</option>`).join('')}</select></label>
     <label class="f" style="margin-top:8px">Ghi chú<input type="text" id="kp_g" value="${esc(x.ghi || '')}"></label>
     ${pt ? `<h2 style="margin:12px 0 6px">👷 Người làm kiện <span class="muted" id="kp_cnt"></span></h2><input type="text" id="kp_find" placeholder="🔍 Tìm tên / mã…" style="margin-bottom:8px">
     <p class="muted" style="margin:0 0 6px">Chỉ hiện người được chấm công ngày đó ở tổ ${kienBPs().map(b => esc(b.ten)).join(', ')}.</p>
@@ -912,7 +988,8 @@ function pkShow(id) { const q = noAcc($('#' + id + '_q').value), l = $('#' + id 
   const hit = ST.dm.ns.filter(e => { const t = noAcc(e.ma + ' ' + e.ho_ten); return words.every(w => t.includes(w)); }).slice(0, 40);
   l.innerHTML = hit.map(e => `<button type="button" data-pkpick="${id}~${esc(e.ma)}"><b>${esc(e.ho_ten)}</b><span>${esc(e.ma)}${e.nghi_tu ? ' · nghỉ việc' : ''}</span></button>`).join('') || '<div class="muted" style="padding:10px">Không tìm thấy</div>';
   l.style.display = 'block'; }
-function syncKP() { const el = $('#kp_khoi'); if (!el) return; const k = kKhoi({day: pnum($('#kp_day').value), rong: pnum($('#kp_rong').value), dai: pnum($('#kp_dai').value), n: pnum($('#kp_n').value)});
+function syncKP() { const el = $('#kp_khoi'); if (!el) return;
+  const fb = $('#kp_full'); if (fb) fb.textContent = '→ ' + U($('#kp_base').value) + '-' + S($('#kp_seq').value); const k = kKhoi({day: pnum($('#kp_day').value), rong: pnum($('#kp_rong').value), dai: pnum($('#kp_dai').value), n: pnum($('#kp_n').value)});
   el.textContent = k ? fmt(k, 4) + ' m³' : '-'; const c = $('#kp_cnt'); if (c) { const np = $$('#kp_list input:checked').length; c.textContent = np ? `(${np} người · ${fmt(r4(k / np), 4)} m³/người)` : '(chưa chọn)'; } }
 function vSLT() {
   const m = M(), mon = canMoney();
@@ -1181,14 +1258,20 @@ function modalNS(ma) {
 /* ---------- ĐỊNH MỨC ---------- */
 function vDM() {
   const m = M(), nd = daysIn(ST.cur), may = ST.dm.may.map(x => x.ma);
-  const head = `<tr><th>Ngày</th>${may.map(x => `<th class="n">${esc(x)}</th>`).join('')}<th class="n">Tổng</th></tr>`;
-  let rows = '', tc = {}, tp = {};
+  const head = `<thead><tr><th>Ngày</th><th class="n">Tổng cây (t)</th><th class="n">Tổng phôi (t)</th><th class="n">Định mức</th>${may.map(x => `<th class="n">${esc(x)}</th>`).join('')}</tr></thead>`;
+  let rows = '', tc = {}, tp = {}, TC = 0, TP = 0;
   for (let d = 1; d <= nd; d++) { let sc = 0, sp = 0;
-    const cells = may.map(x => { const c = tanDay(m, x, d), p = tanDay(m, x, d, 'PHOI'); sc += c; sp += p; tc[x] = (tc[x] || 0) + c; tp[x] = (tp[x] || 0) + p; return `<td class="n">${c ? fmt(c, 2) : ''}${p ? `<br><small class="muted">${dmText(c, p)}</small>` : ''}</td>`; }).join('');
-    if (sc || sp) rows += `<tr><td>${wdName(ST.cur, d)} ${pad(d)}</td>${cells}<td class="n"><b>${fmt(sc, 2)}</b></td></tr>`; }
-  const T = may.reduce((a, x) => a + (tc[x] || 0), 0), Pp = may.reduce((a, x) => a + (tp[x] || 0) + num(m.phoi[x]), 0);
-  rows += `<tr><th>Tháng</th>${may.map(x => `<th class="n">${fmt(tc[x] || 0, 2)}<br><small>${dmText(tc[x] || 0, (tp[x] || 0) + num(m.phoi[x]))}</small></th>`).join('')}<th class="n">${fmt(T, 2)}<br><small>${dmText(T, Pp)}</small></th></tr>`;
-  return `<div class="card"><h2>📈 Định mức cây / phôi – T${ST.cur.slice(5)}</h2><p class="muted">Ô: tấn cây; dòng nhỏ: định mức = tấn cây / tấn phôi.</p><div class="scroll"><table class="dmc">${head}${rows}</table></div></div>`;
+    const cells = may.map(x => { const c = tanDay(m, x, d), p = tanDay(m, x, d, 'PHOI'); sc += c; sp += p; tc[x] = (tc[x] || 0) + c; tp[x] = (tp[x] || 0) + p;
+      return `<td class="n">${c ? fmt(c, 2) : ''}${p ? `<br><small class="muted">phôi ${fmt(p, 2)} · ${dmText(c, p)}</small>` : ''}</td>`; }).join('');
+    TC += sc; TP += sp;
+    if (sc || sp) rows += `<tr><td>${wdName(ST.cur, d)} <b>${pad(d)}</b></td><td class="n b">${fmt(sc, 3)}</td><td class="n b">${sp ? fmt(sp, 3) : '-'}</td><td class="n tl">${dmText(sc, sp)}</td>${cells}</tr>`; }
+  const ext = may.reduce((a, x) => a + num(m.phoi[x]), 0);
+  const foot = `<tr class="tot"><td>Cả tháng</td><td class="n">${fmt(TC, 3)}</td><td class="n">${fmt(TP + ext, 3)}${ext ? `<br><small>gồm ${fmt(ext, 3)} nhập tháng</small>` : ''}</td><td class="n">${dmText(TC, TP + ext)}</td>
+    ${may.map(x => `<td class="n">${fmt(tc[x] || 0, 2)}<br><small>phôi ${fmt((tp[x] || 0) + num(m.phoi[x]), 2)} · ${dmText(tc[x] || 0, (tp[x] || 0) + num(m.phoi[x]))}</small></td>`).join('')}</tr>`;
+  return `<div class="card"><h2>📈 Định mức cây / phôi – T${ST.cur.slice(5)}/${ST.cur.slice(0, 4)}</h2>
+    <div class="stat"><div><span>Tổng tấn cây</span><b>${fmt(TC, 3)}</b></div><div><span>Tổng tấn phôi</span><b>${fmt(TP + ext, 3)}</b></div><div class="hi"><span>Định mức tháng</span><b>${dmText(TC, TP + ext)}</b></div></div>
+    <p class="muted">Mỗi ô máy: tấn cây; dòng nhỏ: tấn phôi và định mức (cây ÷ phôi) của máy. Ba cột đầu: tổng tấn cây, tổng tấn phôi và định mức của cả xưởng trong ngày.</p>
+    <div class="scroll big"><table class="th">${head}<tbody>${rows || `<tr><td colspan="${may.length + 4}" class="muted">Chưa có số cân</td></tr>`}</tbody><tfoot>${foot}</tfoot></table></div></div>`;
 }
 /* ---------- KIỂM TRA ---------- */
 function vKT() { const R = payroll();
@@ -1208,11 +1291,17 @@ function vXN() {
    <div class="card"><h2>💾 Sao lưu toàn bộ</h2><div class="g2"><button class="btn" data-act="backup">⬇ Tải file sao lưu (.json)</button><button class="btn" data-act="restore">⬆ Khôi phục sao lưu</button></div><input type="file" id="rstfile" accept=".json" style="display:none"></div>`;
 }
 function vTK() {
-  return `<div class="card"><h2>📱 Thiết bị</h2><div class="g2"><label class="f">Tên thiết bị<input type="text" data-dev="name" value="${esc(ST.device.name)}"></label>
-    <label class="f">Người dùng<input type="text" data-dev="user" value="${esc(ST.device.user || '')}"></label>
-    <label class="f">Máy này dùng ở<select data-dev="role"><option value="XUONG" ${ST.device.role === 'XUONG' ? 'selected' : ''}>Xưởng (không thấy tiền)</option><option value="VP" ${ST.device.role !== 'XUONG' ? 'selected' : ''}>Văn phòng</option></select></label>
+  const acc = ST.dm.acc, vp = isVP();
+  const rows = acc.map(x => `<div class="ent"><div><div class="c">${esc(x.ten)} ${x.id === USER.id ? '<span class="chip g">đang dùng</span>' : ''}</div><div class="meta">${x.role === 'VP' ? '🏢 Văn phòng – thấy tiền, bảng giá, lương' : '🏭 Xưởng – chấm công, cân, kiện (không thấy tiền)'}</div></div><div></div>
+     <div class="row">${vp || x.id === USER.id ? `<button class="btn sm" data-accpin="${x.id}">Đổi PIN</button>` : ''}${vp && x.id !== USER.id ? `<button class="btn sm red" data-accdel="${x.id}">Xoá</button>` : ''}</div></div>`).join('');
+  return `<div class="card"><h2>👤 Tài khoản (${acc.length})</h2><p class="muted">Mỗi người một tài khoản và mã PIN. Văn phòng xuất file → máy xưởng nhập là có cùng tài khoản. Tự khoá sau ${LOCK_MIN} phút không dùng.</p>${rows}
+    ${vp ? `<h2 style="margin-top:14px">＋ Thêm tài khoản</h2><div class="g2"><label class="f">Tên<input type="text" id="na_ten" placeholder="VD: Tổ trưởng Hải"></label>
+      <label class="f">Quyền<select id="na_role"><option value="XUONG">Xưởng (không thấy tiền)</option><option value="VP">Văn phòng</option></select></label>
+      <label class="f">Mã PIN (4–8 số)<input type="password" id="na_pin" inputmode="numeric" maxlength="8" autocomplete="new-password"></label></div>
+      <p><button class="btn gr" data-act="accadd">＋ Thêm tài khoản</button> <button class="btn" data-act="recnew">🔑 Tạo mã khôi phục mới</button></p>` : ''}</div>
+   <div class="card"><h2>📱 Thiết bị</h2><div class="g2"><label class="f">Tên thiết bị<input type="text" data-dev="name" value="${esc(ST.device.name)}"></label>
     <label class="f">Bì mặc định khi cân (kg)<input type="number" data-appv="bi" value="${ST.app.bi ?? 60}"></label></div>
-    <p class="muted">Mã thiết bị: ${esc(ST.device.id)} · Phiên bản ${APP_VER}</p><p><button class="btn red" data-act="wipe">Xoá dữ liệu trên máy này</button></p></div>
+    <p class="muted">Mã thiết bị: ${esc(ST.device.id)} · Phiên bản ${APP_VER}</p>${vp ? '<p><button class="btn red" data-act="wipe">Xoá dữ liệu trên máy này</button></p>' : ''}</div>
    <div class="card"><h2>Nhật ký</h2>${(ST.log || []).slice(0, 80).map(x => `<div class="muted">${esc(x.at)} · ${esc(x.a)}</div>`).join('') || '<p class="muted">Trống</p>'}</div>`;
 }
 
@@ -1305,8 +1394,10 @@ async function buildInputWB(ym) {
   tbl(wb, 'SO_CAN', 'Mỗi lần cân 1 dòng. Loại: CAY / PHOI', ['Ngày', 'Máy', 'Loại', 'Số kg', 'Bì (kg)', 'Số tấn', 'Giờ', 'Ghi chú', 'Người nhập', 'ID', 'Cập nhật'],
     m.can.slice().sort((a, b) => a.d - b.d || S(a.may).localeCompare(S(b.may)) || S(a.gio).localeCompare(S(b.gio))).map(c => [c.d, c.may, c.loai || 'CAY', c.kg, c.bi, c.tan, c.gio, c.ghi, c.by, c.id, c.t]), [7, 7, 7, 10, 9, 10, 8, 20, 14, 10, 26]);
   tbl(wb, 'SL_THANG', 'Tấn máy tự bo, tấn phôi ngoài sổ cân (cả tháng)', ['Máy', 'Tự bo (tấn)', 'Phôi (tấn)'], dm.may.map(x => [x.ma, m.tubo[x.ma] ?? null, m.phoi[x.ma] ?? null]), [8, 12, 12]);
-  tbl(wb, 'KIEN', 'Kiện: khối = dày×rộng×dài×số thanh/10^9', ['Mã kiện', 'Ngày', 'Mã BP', 'Hạng mục', 'Dày', 'Rộng', 'Dài', 'Số thanh', 'Khối (m³)', 'Người làm', 'Ghi chú', 'ID', 'Cập nhật'],
-    m.kien.slice().sort((a, b) => a.d - b.d || S(a.ma).localeCompare(S(b.ma))).map(k => [k.ma, k.d, k.bp, k.hm, k.day, k.rong, k.dai, k.n, kKhoi(k), (k.ppl || []).join(', '), k.ghi, k.id, k.t]), [12, 6, 8, 16, 7, 7, 8, 9, 10, 26, 18, 10, 26]);
+  tbl(wb, 'KIEN', 'Kiện: khối = dày×rộng×dài×số thanh/10^9', ['Mã kiện', 'Ngày', 'Mã BP', 'Hạng mục', 'Dày', 'Rộng', 'Dài', 'Số thanh', 'Khối (m³)', 'Người làm', 'Ghi chú', 'ID', 'Cập nhật', 'Chất lượng'],
+    m.kien.slice().sort((a, b) => a.d - b.d || S(a.ma).localeCompare(S(b.ma))).map(k => [k.ma, k.d, k.bp, k.hm, k.day, k.rong, k.dai, k.n, kKhoi(k), (k.ppl || []).join(', '), k.ghi, k.id, k.t, k.cl || null]), [12, 6, 8, 16, 7, 7, 8, 9, 10, 26, 18, 10, 26, 10]);
+  tbl(wb, 'TAI_KHOAN', 'Tài khoản (mã PIN đã mã hoá)', ['ID', 'Tên', 'Quyền', 'Salt', 'Hash', 'Lúc'], [...dm.acc.map(x => [x.id, x.ten, x.role, x.salt, x.h, x.t || dm.accT || null]), ...Object.entries(dm.accDel || {}).map(([id, t]) => [id, '', 'XOA', '', '', t]), ...(dm.rec ? [['REC', '', '', dm.rec.salt, dm.rec.h, dm.recT || dm.accT || null]] : [])], [10, 20, 8, 16, 66, 26], true);
+  tbl(wb, 'CHAT_LUONG', 'Loại chất lượng kiện', ['Mã', 'Tên'], dm.cl.map(c => [c.ma, c.ten]), [8, 20], true);
   tbl(wb, 'SAN_LUONG_TO', 'Sản lượng tổ nhập tay – cộng vào quỹ bộ phận', ['Mã BP', 'Máy', 'Hạng mục', 'Số lượng', 'Đơn giá', 'Ghi chú', 'ID', 'Cập nhật'], m.slt.map(x => [x.bp, x.may || null, x.hm, x.sl, mo(x.dg), x.ghi, x.id, x.t]), [9, 7, 20, 11, 11, 24, 10, 26]);
   tbl(wb, 'CONG_NHAT', 'Công nhật & điều công cộng thêm', ['Ngày', 'Mã NV', 'Họ tên', 'Việc', 'Số công', 'Đơn giá', 'Thành tiền', 'Ghi chú', 'ID', 'Cập nhật'],
     m.cn.map(x => [x.d, x.ma, nameOf(x.ma), x.viec, x.cong, mo(x.dg), mo(isNum(x.tien) ? x.tien : null), x.ghi, x.id, x.t]), [6, 10, 24, 30, 8, 11, 12, 18, 10, 26]);
@@ -1365,12 +1456,18 @@ async function parseInput(buf) {
   const IDS = (rows, f) => rows.map(x => { const o = f(x); o.id = S(G(x, 'ID')) || ''; o.t = t(G(x, 'CẬP NHẬT')); return o; });
   mo.can = IDS((readTbl(wb, 'SO_CAN') || []).filter(x => G(x, 'NGÀY') && G(x, 'MÁY')), x => ({d: +G(x, 'NGÀY'), may: U(G(x, 'MÁY')), loai: U(G(x, 'LOẠI')) || 'CAY', kg: pnum(G(x, 'SỐ KG')), bi: pnum(G(x, 'BÌ')), tan: pnum(G(x, 'SỐ TẤN')) || 0, gio: S(G(x, 'GIỜ')), ghi: S(G(x, 'GHI')), by: S(G(x, 'NGƯỜI NHẬP'))}));
   mo.kien = IDS((readTbl(wb, 'KIEN') || []).filter(x => G(x, 'MÃ KIỆN')), x => ({ma: U(G(x, 'MÃ KIỆN')), d: +G(x, 'NGÀY'), bp: U(G(x, 'MÃ BP')), hm: S(G(x, 'HẠNG')), day: pnum(G(x, 'DÀY')), rong: pnum(G(x, 'RỘNG')), dai: pnum(G(x, 'DÀI')), n: pnum(G(x, 'SỐ THANH')),
-    ppl: S(G(x, 'NGƯỜI LÀM')).split(/[,;\s]+/).map(U).filter(Boolean), ghi: S(G(x, 'GHI'))}));
+    ppl: S(G(x, 'NGƯỜI LÀM')).split(/[,;\s]+/).map(U).filter(Boolean), ghi: S(G(x, 'GHI')), cl: U(G(x, 'CHẤT LƯỢNG'))}));
   mo.slt = IDS((readTbl(wb, 'SAN_LUONG_TO') || []).filter(x => G(x, 'MÃ BP')), x => ({bp: U(G(x, 'MÃ BP')), may: U(G(x, 'MÁY')), hm: S(G(x, 'HẠNG')), sl: pnum(G(x, 'SỐ LƯỢNG')), dg: pnum(G(x, 'ĐƠN GIÁ')), ghi: S(G(x, 'GHI'))}));
   mo.cn = IDS((readTbl(wb, 'CONG_NHAT') || []).filter(x => G(x, 'MÃ NV')), x => ({d: +G(x, 'NGÀY') || 0, ma: U(G(x, 'MÃ NV')), viec: S(G(x, 'VIỆC')), cong: pnum(G(x, 'SỐ CÔNG')), dg: pnum(G(x, 'ĐƠN GIÁ')), tien: pnum(G(x, 'THÀNH TIỀN')), ghi: S(G(x, 'GHI'))}));
   mo.ps = IDS((readTbl(wb, 'PHAT_SINH') || []).filter(x => G(x, 'MÃ NV')), x => ({ma: U(G(x, 'MÃ NV')), loai: U(G(x, 'LOẠI')) || 'CONG', tien: pnum(G(x, 'SỐ TIỀN')) || 0, ghi: S(G(x, 'GHI'))}));
   mo.tubo = {}; mo.phoi = {}; for (const x of readTbl(wb, 'SL_THANG') || []) { const my = U(G(x, 'MÁY')); if (!my) continue; const a = pnum(G(x, 'TỰ BO')), b = pnum(G(x, 'PHÔI')); if (a !== null) mo.tubo[my] = a; if (b !== null) mo.phoi[my] = b; }
   mo.cui = pnum(info.CUI_BIA_BAN); mo.bcg = pnum(info.BO_CAY_GHEP); mo.sT = S(info.SL_T) || now;
+  F.acc = []; F.rec = null; F.accT = '';
+  for (const x of readTbl(wb, 'TAI_KHOAN') || []) { const id = S(G(x, 'ID')); if (!id) continue; F.accT = S(G(x, 'LÚC')) || F.accT;
+    const q = U(G(x, 'QUYỀN')), lt = S(G(x, 'LÚC'));
+    if (id === 'REC') F.rec = {salt: S(G(x, 'SALT')), h: S(G(x, 'HASH')), t: lt}; else if (q === 'XOA') (F.accDel = F.accDel || {})[id] = lt;
+    else F.acc.push({id, ten: S(G(x, 'TÊN')), role: q === 'VP' ? 'VP' : 'XUONG', salt: S(G(x, 'SALT')), h: S(G(x, 'HASH')), t: lt}); }
+  F.cl = (readTbl(wb, 'CHAT_LUONG') || []).filter(x => G(x, 'MÃ')).map(x => ({ma: U(G(x, 'MÃ')), ten: S(G(x, 'TÊN'))}));
   F.m = mo; return F;
 }
 const sig = (o, ks) => ks.map(k => S(Array.isArray(o[k]) ? o[k].join(',') : o[k])).join('|');
@@ -1405,6 +1502,15 @@ function mergeFile(F, mode) {
     for (const k of ['DON_GIA_COM', 'CONG_DOAN', 'BHXH_NLD', 'NGUONG_THUONG_SL', 'MUC_THUONG_SL', 'DIEU_CONG']) if (!isNum(dm.params[k])) dm.params[k] = 0;
     if (Object.keys(F.dm.xv0).length) dm.xv0 = F.dm.xv0; dm.giaT = F.dm.giaT; rep.push('Bảng giá: lấy theo file (mới hơn)'); }
   else if (!F.hasMoney && !dm.bp.length) { dm.may = F.dm.may; dm.bp = F.dm.bp; dm.hm = F.dm.hm; }
+  { let na = 0; dm.accDel = dm.accDel || {};
+    for (const [id, t] of Object.entries(F.accDel || {})) { const l = dm.acc.find(x => x.id === id); if (l && t > (l.t || '')) { dm.acc = dm.acc.filter(x => x.id !== id); na++; } if (t > (dm.accDel[id] || '')) dm.accDel[id] = t; }
+    for (const a of F.acc) { if (dm.accDel[a.id] && dm.accDel[a.id] >= (a.t || '')) continue; const i = dm.acc.findIndex(x => x.id === a.id);
+      if (i < 0) { dm.acc.push(a); na++; } else if ((a.t || '') > (dm.acc[i].t || '')) { dm.acc[i] = a; na++; } }
+    if (F.rec && (!dm.rec || (F.rec.t || '') > (dm.recT || ''))) { dm.rec = {salt: F.rec.salt, h: F.rec.h}; dm.recT = F.rec.t; }
+    if (na) { dm.accT = isoNow(); rep.push(`Tài khoản: cập nhật ${na}`); }
+    if (USER && !dm.acc.find(x => x.id === USER.id)) USER = null; }
+  for (const c of F.cl) if (!dm.cl.some(y => y.ma === c.ma)) dm.cl.push(c);
+  for (const k of F.m.kien) if (k.cl && !dm.cl.some(y => y.ma === k.cl)) dm.cl.push({ma: k.cl, ten: 'Loại ' + k.cl});
   // tháng
   const f = F.m, ym = F.ym; if (mode === 'thay') ST.months[ym] = newMonth(ym);
   const m = M(ym), nd = daysIn(ym); m.wdT = m.wdT || {}; m.vangT = m.vangT || {};
@@ -1473,7 +1579,7 @@ async function exportRange(from, to) {
     for (const [u, p] of Object.entries(effDay(ym, d))) for (const [ma, c] of Object.entries(p)) { const [b, my] = u.split('|'); xr.push([ds, b, bpName(b), my || null, ma, nameOf(ma), c, (m.vang[d] || {})[ma] || null]);
       const s = sum[ma] = sum[ma] || {}; s[b] = (s[b] || 0) + c; }
     for (const c of m.can.filter(x => x.d === d)) cr.push([ds, c.may, c.loai || 'CAY', c.kg, c.bi, c.tan, c.gio, c.ghi]);
-    for (const k of m.kien.filter(x => x.d === d)) kr.push([ds, k.ma, bpName(k.bp), k.hm, k.day, k.rong, k.dai, k.n, kKhoi(k), (k.ppl || []).join(', ')]);
+    for (const k of m.kien.filter(x => x.d === d)) kr.push([ds, k.ma, bpName(k.bp), k.cl || null, k.hm, k.day, k.rong, k.dai, k.n, kKhoi(k), (k.ppl || []).join(', ')]);
     for (const x of m.cn.filter(x => x.d === d)) nr.push([ds, x.ma, nameOf(x.ma), x.viec, x.cong]);
   }
   const bps = ST.dm.bp.map(b => b.ma);
@@ -1481,7 +1587,7 @@ async function exportRange(from, to) {
   tbl(wb, 'TONG_CONG', `Tổng công theo bộ phận từ ${from} đến ${to}`, ['Mã NV', 'Họ tên', ...bps.map(bpName), 'Tổng'], Object.entries(sum).map(([ma, s]) => [ma, nameOf(ma), ...bps.map(b => s[b] || null), Object.values(s).reduce((a, c) => a + c, 0)]), [10, 26]);
   tbl(wb, 'XEP_VIEC', 'Ai làm bộ phận nào ngày nào', ['Ngày', 'Mã BP', 'Bộ phận', 'Máy', 'Mã NV', 'Họ tên', 'Công', 'Vắng'], xr, [12, 8, 20, 7, 10, 26, 7, 7]);
   tbl(wb, 'SO_CAN', 'Sổ cân', ['Ngày', 'Máy', 'Loại', 'Số kg', 'Bì', 'Số tấn', 'Giờ', 'Ghi chú'], cr, [12, 7, 7, 10, 8, 10, 8, 20]);
-  tbl(wb, 'KIEN', 'Kiện', ['Ngày', 'Mã kiện', 'Bộ phận', 'Hạng mục', 'Dày', 'Rộng', 'Dài', 'Số thanh', 'Khối', 'Người làm'], kr, [12, 12, 20, 16]);
+  tbl(wb, 'KIEN', 'Kiện', ['Ngày', 'Mã kiện', 'Bộ phận', 'Chất lượng', 'Hạng mục', 'Dày', 'Rộng', 'Dài', 'Số thanh', 'Khối', 'Người làm'], kr, [12, 12, 20, 10, 16]);
   tbl(wb, 'CONG_NHAT', 'Công nhật', ['Ngày', 'Mã NV', 'Họ tên', 'Việc', 'Số công'], nr, [12, 10, 26, 30]);
   download(await wb.xlsx.writeBuffer(), `DU_LIEU_${from}_den_${to}.xlsx`);
 }
@@ -1610,7 +1716,7 @@ function delNS(mas) { let soft = 0, hard = 0; const today = new Date().toISOStri
     else { ST.dm.ns = ST.dm.ns.filter(x => x.ma !== ma); ST.dm.xoa[ma] = isoNow(); for (const l of Object.values(ST.dm.xv0)) { const i = l.indexOf(ma); if (i >= 0) l.splice(i, 1); } hard++; } }
   logAct(`Xoá nhân sự: ${mas.join(', ')}`); return {soft, hard}; }
 document.addEventListener('click', async ev => {
-  const t = ev.target.closest('[data-act],[data-tab],[data-grp],[data-cong],[data-congx],[data-vmenu],[data-vang],[data-rm],[data-add],[data-addmode],[data-xep],[data-congview],[data-can],[data-canl],[data-candel],[data-slv],[data-kf],[data-kien],[data-goto],[data-cn],[data-slip],[data-psdel],[data-sltdel],[data-giav],[data-bpdel],[data-lndel],[data-kiemdel],[data-hmdel],[data-maydel],[data-nsedit],[data-nssel],[data-tachclr],[data-kqg],[data-pkpick],[data-comdel]');
+  const t = ev.target.closest('[data-act],[data-tab],[data-grp],[data-cong],[data-congx],[data-vmenu],[data-vang],[data-rm],[data-add],[data-addmode],[data-xep],[data-congview],[data-can],[data-canl],[data-candel],[data-slv],[data-kf],[data-kien],[data-goto],[data-cn],[data-slip],[data-psdel],[data-sltdel],[data-giav],[data-bpdel],[data-lndel],[data-kiemdel],[data-hmdel],[data-maydel],[data-nsedit],[data-nssel],[data-tachclr],[data-kqg],[data-pkpick],[data-comdel],[data-lgsel],[data-accpin],[data-accdel],[data-kcl]');
   if (!t) return; const d = t.dataset, m = ST ? M() : null;
   if (d.tab) { TAB = d.tab; closeModal(); render(); window.scrollTo(0, 0); return; }
   if (d.grp) { GRP = d.grp; rerender(); return; }
@@ -1649,9 +1755,36 @@ document.addEventListener('click', async ev => {
   if (d.nssel) { NSSEL.has(d.nssel) ? NSSEL.delete(d.nssel) : NSSEL.add(d.nssel); rerender(); return; }
   const a = d.act;
   if (a === 'mclose') { closeModal(); return; }
-  if (a === 'setup') { const name = S($('#s_dev').value); if (!name) return toast('Nhập tên thiết bị');
-    const seed = JSON.parse(JSON.stringify(SEED)); ST = {v: 4, device: {id: 'TB' + rid(5), name, role: $('#s_role').value, user: S($('#s_name').value)}, app: {bi: 60}, cur: curYM(), dm: seed.dm, months: {}, log: []};
-    if (seed.months) ST.months = seed.months; fix(); M(); logAct('Thiết lập thiết bị'); save(true); render(); return; }
+  if (a === 'setup') { const name = S($('#s_dev').value), ten = S($('#s_name').value), p1 = $('#s_pin').value, p2 = $('#s_pin2').value;
+    if (!name) return toast('Nhập tên thiết bị'); if (!ten) return toast('Nhập tên tài khoản'); if (!pinOK(p1)) return toast('Mã PIN gồm 4–8 chữ số'); if (p1 !== p2) return toast('Hai lần nhập PIN không khớp');
+    const seed = JSON.parse(JSON.stringify(SEED)); ST = {v: 4, device: {id: 'TB' + rid(5), name}, app: {bi: 60}, cur: curYM(), dm: seed.dm, months: {}, log: []};
+    if (seed.months) ST.months = seed.months; fix(); M(); const acc = makeAcc(ten, 'VP', p1); ST.dm.acc = [acc]; ST.dm.accT = isoNow(); USER = acc; ST.app.lastUser = acc.id;
+    const code = newRecovery(); logAct('Thiết lập thiết bị'); save(true); render(); showRecovery(code); return; }
+  if (a === 'accfirst') { const ten = S($('#ca_ten').value), p1 = $('#ca_pin').value, p2 = $('#ca_pin2').value;
+    if (!ten) return toast('Nhập tên'); if (!pinOK(p1)) return toast('Mã PIN gồm 4–8 chữ số'); if (p1 !== p2) return toast('Hai lần nhập PIN không khớp');
+    const acc = makeAcc(ten, 'VP', p1); ST.dm.acc = [acc]; ST.dm.accT = isoNow(); USER = acc; ST.app.lastUser = acc.id; const code = newRecovery(); logAct('Tạo tài khoản quản lý'); save(true); render(); showRecovery(code); return; }
+  if (a === 'imppre') { window._imode = 'gop'; $('#impfile').click(); return; }
+  if (d.lgsel) { LOGIN.sel = d.lgsel; LOGIN.fail = 0; render(); return; }
+  if (a === 'login') { if (Date.now() < LOGIN.until) return; const acc = ST.dm.acc.find(x => x.id === LOGIN.sel), p = $('#lg_pin').value;
+    if (acc && pinOK(p) && pinHash(p, acc.salt) === acc.h) { USER = acc; LOGIN.fail = 0; ST.app.lastUser = acc.id; LAST_ACT = Date.now(); logAct('Đăng nhập'); save(); TAB = 'cc'; render(); return; }
+    LOGIN.fail++; if (LOGIN.fail >= 5) { LOGIN.until = Date.now() + 30000; LOGIN.fail = 0; setTimeout(render, 30500); } render(); return; }
+  if (a === 'forgot') { LOGIN.mode = 'forgot'; render(); return; }
+  if (a === 'lgback') { LOGIN.mode = 'login'; render(); return; }
+  if (a === 'forgotok') { const rec = ST.dm.rec, code = U($('#fg_code').value), p = $('#fg_pin').value, acc = ST.dm.acc.find(x => x.id === $('#fg_u').value);
+    if (!rec || pinHash(code, rec.salt) !== rec.h) return toast('Mã khôi phục không đúng'); if (!pinOK(p)) return toast('Mã PIN gồm 4–8 chữ số');
+    acc.salt = rid(12); acc.h = pinHash(p, acc.salt); acc.t = ST.dm.accT = isoNow(); LOGIN.mode = 'login'; LOGIN.sel = acc.id; save(true); render(); toast('Đã đặt PIN mới, hãy đăng nhập'); return; }
+  if (a === 'lock') { logAct('Khoá'); save(true); USER = null; closeModal(); render(); return; }
+  if (a === 'accadd') { const ten = S($('#na_ten').value), p = $('#na_pin').value; if (!ten) return toast('Nhập tên'); if (!pinOK(p)) return toast('Mã PIN gồm 4–8 chữ số');
+    ST.dm.acc.push(makeAcc(ten, $('#na_role').value, p)); ST.dm.accT = isoNow(); logAct('Thêm tài khoản ' + ten); save(); rerender(); toast('Đã thêm tài khoản ' + ten); return; }
+  if (d.accpin) { const acc = ST.dm.acc.find(x => x.id === d.accpin); const p1 = await askText(`PIN mới cho ${acc.ten} (4–8 số)`, '', 'numeric'); if (p1 === null) return; if (!pinOK(p1)) return toast('Mã PIN gồm 4–8 chữ số');
+    const p2 = await askText('Nhập lại PIN mới', '', 'numeric'); if (p1 !== p2) return toast('Hai lần nhập PIN không khớp');
+    acc.salt = rid(12); acc.h = pinHash(p1, acc.salt); acc.t = ST.dm.accT = isoNow(); logAct('Đổi PIN ' + acc.ten); save(); toast('Đã đổi PIN'); return; }
+  if (d.accdel) { const acc = ST.dm.acc.find(x => x.id === d.accdel); if (!confirm('Xoá tài khoản ' + acc.ten + '?')) return; ST.dm.acc = ST.dm.acc.filter(x => x.id !== d.accdel); (ST.dm.accDel = ST.dm.accDel || {})[d.accdel] = ST.dm.accT = isoNow(); logAct('Xoá tài khoản ' + acc.ten); save(); rerender(); return; }
+  if (a === 'recnew') { if (!confirm('Tạo mã khôi phục mới? Mã cũ sẽ không dùng được nữa.')) return; const code = newRecovery(); ST.dm.accT = isoNow(); save(); showRecovery(code); return; }
+  if (d.kcl) { KIEN.cl = d.kcl; $$('[data-kcl]').forEach(b2 => b2.classList.toggle('on', b2 === t)); if (!KIEN.id) { const bs = kBase(KIEN.bp, KIEN.cl); $('#kp_base').value = bs; $('#kp_seq').value = kNextSeq(bs); } syncKP(); return; }
+  if (a === 'cladd') { const ma = U(await askText('Mã loại chất lượng (1–2 chữ, VD C)', '')); if (!ma) return; if (!/^[A-Z0-9]{1,3}$/.test(ma) || ST.dm.cl.some(c => c.ma === ma)) return toast('Mã không hợp lệ hoặc đã có');
+    const ten = S(await askText('Tên loại', 'Loại ' + ma)) || 'Loại ' + ma; ST.dm.cl.push({ma, ten}); touchGia(); save();
+    const sg = t.closest('.seg'); const nb = document.createElement('button'); nb.type = 'button'; nb.dataset.kcl = ma; nb.textContent = ten; sg.insertBefore(nb, t); nb.click(); return; }
   if (a === 'dprev' || a === 'dnext') { DAY += a === 'dprev' ? -1 : 1; const nd = daysIn(ST.cur); if (DAY < 1) DAY = 1; if (DAY > nd) DAY = nd; rerender(); return; }
   if (a === 'wd') { m.wd[DAY - 1] = m.wd[DAY - 1] ? 0 : 1; (m.wdT = m.wdT || {})[DAY] = isoNow(); logAct(`Ngày ${DAY}: ${m.wd[DAY - 1] ? 'làm việc' : 'nghỉ chung'}`); save(); rerender(); return; }
   if (a === 'copyprev') { if (!m.xv[DAY]) return toast('Ngày này đang lấy theo hôm trước rồi'); if (!confirm('Bỏ chấm riêng ngày này, lấy như ngày trước?')) return; delete m.xv[DAY]; delete m.tach[DAY]; m.xvT[DAY] = isoNow(); save(); rerender(); return; }
@@ -1663,12 +1796,14 @@ document.addEventListener('click', async ev => {
     m.can.push({id: rid(8), d: CAN.d, may: CAN.may, loai: CAN.loai, kg: u === 'kg' ? v : null, bi: u === 'kg' ? bi : null, tan, gio: hhmm(), ghi: S($('#k_g').value), by: ST.device.user || ST.device.name, t: isoNow()});
     if (u === 'kg') ST.app.bi = bi; logAct(`Cân ${CAN.may} ngày ${CAN.d}: ${tan} t`); save(); modalCan(CAN.may, CAN.d, CAN.loai); rerender(); setTimeout(() => { const f = $('#k_v'); f && f.focus(); }, 50); return; }
   if (a === 'kienadd') { modalKien(null); return; }
-  if (a === 'kiensave') { const ma = U($('#kp_ma').value), dd = +$('#kp_d').value, o = bpOf(KIEN.bp), pt = o.loai === 'KIEN';
-    const x = {ma, d: dd, bp: KIEN.bp, hm: S($('#kp_hm').value), day: pnum($('#kp_day').value), rong: pnum($('#kp_rong').value), dai: pnum($('#kp_dai').value), n: pnum($('#kp_n').value), ghi: S($('#kp_g').value), ppl: pt ? $$('#kp_list input:checked').map(i => i.value) : [], t: isoNow()};
+  if (a === 'kiensave') { const base = U($('#kp_base').value), sq0 = S($('#kp_seq').value), seq = /^\d+$/.test(sq0) ? sq0.padStart(3, '0') : U(sq0), ma = base && seq ? base + '-' + seq : '', dd = +$('#kp_d').value, o = bpOf(KIEN.bp), pt = o.loai === 'KIEN';
+    const x = {ma, d: dd, bp: KIEN.bp, hm: S($('#kp_hm').value), day: pnum($('#kp_day').value), rong: pnum($('#kp_rong').value), dai: pnum($('#kp_dai').value), n: pnum($('#kp_n').value), ghi: S($('#kp_g').value), ppl: pt ? $$('#kp_list input:checked').map(i => i.value) : [], cl: hasCL(KIEN.bp) ? KIEN.cl : '', t: isoNow()};
+    if (!x.hm) { const h = hmByDay(KIEN.bp, x.day); if (h) x.hm = h; }
     if (!ma) return toast('Nhập mã kiện'); if (!(dd >= 1 && dd <= daysIn(ST.cur))) return toast('Ngày không hợp lệ'); if (m.kien.some(y => y.ma === ma && y.id !== KIEN.id)) return toast('Mã kiện ' + ma + ' đã có');
     if (!(x.day > 0 && x.rong > 0 && x.dai > 0 && x.n > 0)) return toast('Nhập đủ dày, rộng, dài, số thanh');
     if (pt && !x.ppl.length && !confirm('Kiện chưa gán người làm – vẫn lưu?')) return;
     if (KIEN.id) { const i = m.kien.findIndex(y => y.id === KIEN.id); x.id = KIEN.id; m.kien[i] = x; } else { x.id = rid(8); m.kien.push(x); }
+    if (base) m.kbase[kKey(KIEN.bp, x.cl)] = base;
     logAct(`Kiện ${ma} ${fmt(kKhoi(x), 4)} m³`); save(); rerender(); if (d.next) { modalKien(null); toast('Đã lưu ' + ma); } else closeModal(); return; }
   if (a === 'kiendel') { if (!confirm('Xoá kiện này?')) return; m.kien = m.kien.filter(y => y.id !== KIEN.id); m.del[KIEN.id] = isoNow(); save(); closeModal(); rerender(); return; }
   if (a === 'sltadd') { const b = ST.dm.bp.find(x => x.loai === 'QUY'); m.slt.push({id: rid(8), bp: b ? b.ma : '', may: '', hm: '', sl: null, dg: null, ghi: '', t: isoNow()}); save(); rerender(); return; }
@@ -1747,12 +1882,20 @@ document.addEventListener('input', ev => { const t = ev.target;
   if (t.id === 'add_find') filt('#add_list label', t.value);
   if (t.id === 'kp_find') filt('#kp_list label', t.value);
   if (t.id === 'k_v' || t.id === 'k_bi') syncK();
+  if (t.id === 'kp_base') { $('#kp_seq').value = kNextSeq(t.value, KIEN && KIEN.id); syncKP(); }
+  if (t.id === 'kp_seq') syncKP();
+  if (t.id === 'kp_day' && KIEN) { const h = hmByDay(KIEN.bp, pnum(t.value)), hint = $('#kp_hmauto'); if (h) { $('#kp_hm').value = h; hint.textContent = '✓ tự chọn theo chiều dày'; } else if (hint) hint.textContent = pnum(t.value) ? '– chiều dày này chọn tay' : ''; }
   if (['kp_day', 'kp_rong', 'kp_dai', 'kp_n'].includes(t.id)) syncKP();
   if (t.id === 'nsq' || t.id === 'lg_q') { const k = t.id; if (k === 'nsq') NSQ = t.value; else LGF.q = t.value; clearTimeout(window._qT); window._qT = setTimeout(() => { const p = t.selectionStart; rerender(); const f = $('#' + k); if (f) { f.focus(); try { f.setSelectionRange(p, p); } catch (e) {} } }, 300); }
 });
-document.addEventListener('keydown', ev => { if (ev.key === 'Enter' && ev.target.id === 'k_v') { ev.preventDefault(); $('[data-act=canadd]').click(); } });
+document.addEventListener('keydown', ev => { if (ev.key === 'Enter' && ev.target.id === 'lg_pin') { ev.preventDefault(); $('[data-act=login]').click(); return; } if (ev.key === 'Enter' && ev.target.id === 'k_v') { ev.preventDefault(); $('[data-act=canadd]').click(); } });
 window.addEventListener('beforeunload', () => { if (ST) save(true); });
 load(); render();
+
+function showRecovery(code) { showModal(`<h3>🔑 Mã khôi phục<button class="x" data-act="mclose">✕</button></h3>
+  <p>Ghi lại mã này và cất kỹ. Dùng khi quên mã PIN (bấm “Quên mã PIN?” ở màn hình đăng nhập):</p>
+  <p style="font-size:30px;font-weight:900;letter-spacing:4px;text-align:center;background:#fef3c7;border-radius:14px;padding:14px">${esc(code)}</p>
+  <p class="muted">Mã chỉ hiện một lần. Cần mã mới: 📱 Thiết bị → Tạo mã khôi phục mới.</p><p><button class="btn pri blk" data-act="mclose">Đã ghi lại</button></p>`); }
 
 </script>
 <script>
@@ -1761,3 +1904,4 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 </script>
 </body>
 </html>
+
