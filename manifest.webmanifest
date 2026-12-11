@@ -1,11 +1,11 @@
 {
- "name": "Chấm công TX – Gỗ Trường Xuân",
- "short_name": "Chấm công TX",
+ "name": "Xưởng cưa Lương & Sản lượng – Gỗ Trường Xuân",
+ "short_name": "Xưởng cưa",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
  "background_color": "#f4f6fb",
- "theme_color": "#ffffff",
+ "theme_color": "#16426b",
  "lang": "vi",
  "icons": [
   {
